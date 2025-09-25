@@ -1,0 +1,14 @@
+c:\Users\cocom\windows api\PracticaRecursividad\obj\Debug\net9.0\PracticaRecursividad.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\cocom\windows api\PracticaRecursividad\obj\Debug\net9.0\PracticaRecursividad.AssemblyInfoInputs.cache
+c:\Users\cocom\windows api\PracticaRecursividad\obj\Debug\net9.0\PracticaRecursividad.AssemblyInfo.cs
+c:\Users\cocom\windows api\PracticaRecursividad\obj\Debug\net9.0\PracticaRecursividad.csproj.CoreCompileInputs.cache
+c:\Users\cocom\windows api\PracticaRecursividad\bin\Debug\net9.0\PracticaRecursividad.exe
+c:\Users\cocom\windows api\PracticaRecursividad\bin\Debug\net9.0\PracticaRecursividad.deps.json
+c:\Users\cocom\windows api\PracticaRecursividad\bin\Debug\net9.0\PracticaRecursividad.runtimeconfig.json
+c:\Users\cocom\windows api\PracticaRecursividad\bin\Debug\net9.0\PracticaRecursividad.dll
+c:\Users\cocom\windows api\PracticaRecursividad\bin\Debug\net9.0\PracticaRecursividad.pdb
+c:\Users\cocom\windows api\PracticaRecursividad\obj\Debug\net9.0\PracticaRecursividad.dll
+c:\Users\cocom\windows api\PracticaRecursividad\obj\Debug\net9.0\refint\PracticaRecursividad.dll
+c:\Users\cocom\windows api\PracticaRecursividad\obj\Debug\net9.0\PracticaRecursividad.pdb
+c:\Users\cocom\windows api\PracticaRecursividad\obj\Debug\net9.0\PracticaRecursividad.genruntimeconfig.cache
+c:\Users\cocom\windows api\PracticaRecursividad\obj\Debug\net9.0\ref\PracticaRecursividad.dll
